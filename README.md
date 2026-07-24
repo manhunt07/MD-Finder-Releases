@@ -77,4 +77,33 @@ graph TD
 5. Keep the **MD Finder Active** notification visible to ensure persistent protection.
 
 ---
+
+Legal Disclaimer & Terms of Use
+
+    IMPORTANT: PLEASE READ THIS DISCLAIMER CAREFULLY BEFORE USING THIS APPLICATION.
+
+1. Authorized & Legal Use Only
+
+This software is designed solely for lawful purposes, including personal device administration, authorized security testing, theft prevention, and legitimate system management. By installing or using this application, you explicitly agree that:
+
+    You are the legal owner of the device on which this application is installed, or you have express, written authorization from the legal owner to manage and monitor the device.
+
+    You will not use this application for unauthorized surveillance, stalking, unlawful data access, or any activity that violates the privacy rights of others.
+
+2. Compliance with Applicable Laws
+
+It is the sole responsibility of the user to ensure that their use of this software complies with all local, state, federal, and international laws regarding device tracking, administrative monitoring, data wiping, and privacy. The installation or execution of this software on any device without the consent of the owner may constitute a criminal offense under computer crime laws.
+3. Limitation of Liability
+
+This software is provided "AS IS" and "AS AVAILABLE", without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement.
+
+In no event shall the developers, owners, or affiliated distributors of this application be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not limited to, loss of data, unauthorized access, loss of device functionality, or legal repercussions) arising in any way out of the use, misuse, or inability to use this software.
+4. User Responsibility & Indemnification
+
+You assume full responsibility for all actions taken using this application. You agree to defend, indemnify, and hold harmless the developers, administrators, and associated entities from and against any claims, liabilities, damages, losses, or expenses (including legal fees) arising out of or in any way connected with your misuse of this application or violation of these terms.
+
+    Acceptable Use Agreement:
+
+    By continuing, you confirm that you are the owner or authorized administrator of this device. You agree to use this application strictly in compliance with applicable laws. Misuse of tracking, remote administration, or data wiping features for unauthorized surveillance or malicious intent is strictly prohibited. Use at your own risk.
+    
 *© 2026 Manhunt Cybertech. Developed for ultimate device integrity.*
