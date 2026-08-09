@@ -35,7 +35,6 @@ To control your device remotely, send an SMS to your number using the following 
 ### AES-256 Encryption
 All sensitive data, including your SMS Command PIN and Cloud authentication tokens, are stored using hardware-backed **AES-256-GCM** encryption via `EncryptedSharedPreferences`.
 
-### Tanzania Law Compliance (PDPA)
 MD Finder is built with strict adherence to the **Tanzania Personal Data Protection Act (2022)** and the **Cybercrimes Act (2015)**. We prioritize user consent and data integrity, ensuring that tracking telemetry is transmitted securely and only with explicit authorization.
 
 ---
